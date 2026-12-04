@@ -69,7 +69,12 @@
   function writeCache(map, time) {
     if (!canStore) return;
     try {
-      localStorage.setItem(CACHE_KEY, JSON.stringify({ time: time, counts: map }));
+      // appliedAt 记录每个数字的数据时间（API 为抓取时间，JSON 为 updatedAt），
+      // 重新加载时不能统一用抓取时间，否则可能把刚部署的 JSON 误判为旧数据。
+      localStorage.setItem(
+        CACHE_KEY,
+        JSON.stringify({ time: time, counts: map, appliedAt: appliedAt })
+      );
     } catch (e) {}
   }
 
@@ -238,7 +243,8 @@
     counts = cached.counts;
     lastFetch = cached.time;
     Object.keys(counts).forEach(function (key) {
-      appliedAt[key] = cached.time;
+      var stamp = cached.appliedAt && cached.appliedAt[key];
+      appliedAt[key] = typeof stamp === 'number' ? stamp : cached.time;
     });
     apply(cached.counts);
   }
