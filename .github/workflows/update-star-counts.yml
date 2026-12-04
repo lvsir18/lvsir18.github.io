@@ -1,0 +1,50 @@
+name: Update star counts
+
+on:
+  schedule:
+    # 每 15 分钟检查一次；本人仓库变化会立即写入，他人仓库最多每 6 小时写入一次。
+    - cron: '7,22,37,52 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'data/starred.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-star-counts
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch latest counts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE_UPDATE: ${{ github.event_name == 'schedule' && '0' || '1' }}
+        run: node scripts/fetch-star-counts.mjs
+
+      - name: Commit changes
+        run: |
+          git add data/star-counts.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh star counts"
+          git push origin HEAD:main
