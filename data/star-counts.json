@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T05:57:21.490Z",
+  "updatedAt": "2026-12-04T06:02:48.045Z",
   "counts": {
-    "deepseek-ai/deepseek-harness": 290721,
+    "deepseek-ai/deepseek-harness": 290723,
     "flashml-org/freetoken": 17891,
     "hqhq1025/ai-course-notes": 229,
     "kimmeen/time-llm": 2724,
@@ -15,7 +15,7 @@
     "netmanaiops/chatts": 494,
     "shareai-lab/learn-claude-code": 81297,
     "verl-project/verl": 24452,
-    "xerj-org/xerj": 23622,
-    "yetone/magpie": 45463
+    "xerj-org/xerj": 23623,
+    "yetone/magpie": 45467
   }
 }
