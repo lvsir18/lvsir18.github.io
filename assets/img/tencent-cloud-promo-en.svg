@@ -46,9 +46,9 @@
 
   <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',Arial,Helvetica,sans-serif">
     <!-- badge -->
-    <rect x="52" y="28" width="158" height="28" rx="14" fill="#ffffff" fill-opacity=".13" stroke="#ffffff" stroke-opacity=".24"/>
-    <circle cx="68" cy="42" r="4" fill="#fbbf24"/>
-    <text x="80" y="47" font-size="13" font-weight="600" letter-spacing="1" fill="#e0f2fe">SPONSORED · 推广</text>
+    <rect x="52" y="28" width="192" height="28" rx="14" fill="#ffffff" fill-opacity=".13" stroke="#ffffff" stroke-opacity=".24"/>
+    <circle cx="73" cy="42" r="4" fill="#fbbf24"/>
+    <text x="85" y="47" font-size="13" font-weight="600" letter-spacing="1" fill="#e0f2fe">SPONSORED · 推广</text>
 
     <!-- headline & subline -->
     <text x="52" y="108" font-size="36" font-weight="700" letter-spacing="0.2" fill="#ffffff">Tencent Cloud International</text>
