@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="tc-title tc-desc">
+  <title id="tc-title">腾讯云国际站限时特惠：Lighthouse、CVM 云服务器、数据库低至 $1.68/月起</title>
+  <desc id="tc-desc">推广：Tencent Cloud International 热门云产品限时特惠，Lighthouse、CVM 云服务器、云数据库等，低至 $1.68 每月。</desc>
+  <defs>
+    <linearGradient id="tc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#041233"/>
+      <stop offset="0.48" stop-color="#0a3a8f"/>
+      <stop offset="1" stop-color="#0a86d4"/>
+    </linearGradient>
+    <radialGradient id="tc-glow-cyan" cx="0.86" cy="0.28" r="0.46">
+      <stop offset="0" stop-color="#5ee7ff" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#5ee7ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tc-glow-blue" cx="0.08" cy="1" r="0.55">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tc-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6cc"/>
+      <stop offset="1" stop-color="#ffd166"/>
+    </linearGradient>
+    <pattern id="tc-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <clipPath id="tc-clip">
+      <rect width="1200" height="260" rx="20"/>
+    </clipPath>
+    <filter id="tc-shadow" x="-20%" y="-30%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#02102c" flood-opacity=".38"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#tc-clip)">
+    <rect width="1200" height="260" fill="url(#tc-bg)"/>
+    <rect width="1200" height="260" fill="url(#tc-grid)"/>
+    <rect width="1200" height="260" fill="url(#tc-glow-cyan)"/>
+    <rect width="1200" height="260" fill="url(#tc-glow-blue)"/>
+    <circle cx="1090" cy="16" r="150" fill="none" stroke="#93c5fd" stroke-opacity=".18"/>
+    <circle cx="1090" cy="16" r="212" fill="none" stroke="#93c5fd" stroke-opacity=".09"/>
+    <path d="M0 214C220 170 420 250 640 200S980 140 1200 196" fill="none" stroke="#7dd3fc" stroke-opacity=".14" stroke-width="1.5"/>
+    <circle cx="1160" cy="220" r="4" fill="#7dd3fc" fill-opacity=".5"/>
+    <circle cx="1112" cy="188" r="2.5" fill="#ffffff" fill-opacity=".45"/>
+    <circle cx="862" cy="42" r="2.5" fill="#ffffff" fill-opacity=".35"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="19.25" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="1.5"/>
+
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',Arial,Helvetica,sans-serif">
+    <!-- badge -->
+    <rect x="52" y="28" width="170" height="28" rx="14" fill="#ffffff" fill-opacity=".13" stroke="#ffffff" stroke-opacity=".24"/>
+    <circle cx="68" cy="42" r="4" fill="#fbbf24"/>
+    <text x="80" y="47" font-size="13" font-weight="600" letter-spacing="1" fill="#e0f2fe">推广 · SPONSORED</text>
+
+    <!-- headline & subline -->
+    <text x="52" y="108" font-size="38" font-weight="700" letter-spacing="0.5" fill="#ffffff">腾讯云国际站 · 热门云产品精选</text>
+    <text x="52" y="146" font-size="19" fill="#dbeafe">Lighthouse · CVM 云服务器 · 云数据库等爆款限时特惠</text>
+
+    <!-- price -->
+    <text x="52" y="218" font-size="20" fill="#bfdbfe">低至</text>
+    <text x="98" y="223" font-size="60" font-weight="800" fill="url(#tc-gold)">$1.68</text>
+    <text x="264" y="220" font-size="22" fill="#ffffff">/月起</text>
+    <text x="336" y="218" font-size="14" fill="#bfdbfe" fill-opacity=".85">From $1.68/mo</text>
+
+    <!-- right: brand + CTA -->
+    <g transform="translate(918, 32)">
+      <circle cx="27" cy="27" r="27" fill="#ffffff" fill-opacity=".12"/>
+      <path d="M15 38h23a10 10 0 0 0 1.7-19.8A13.5 13.5 0 0 0 13.5 19.7 9.2 9.2 0 0 0 15 38z" fill="none" stroke="#e0f2fe" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M18 28h17M23 34h8" stroke="#7dd3fc" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <text x="986" y="56" font-size="21" font-weight="700" fill="#ffffff">Tencent Cloud</text>
+    <text x="986" y="78" font-size="12.5" letter-spacing="1.4" fill="#bfdbfe">INTERNATIONAL</text>
+
+    <rect x="918" y="132" width="236" height="62" rx="31" fill="#ffffff" filter="url(#tc-shadow)"/>
+    <text x="1022" y="171" text-anchor="middle" font-size="24" font-weight="700" fill="#0a3d91">立即抢购</text>
+    <path d="M1080 160h18m-7-7 7 7-7 7" fill="none" stroke="#0a3d91" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1036" y="228" text-anchor="middle" font-size="13" fill="#dbeafe">限时特惠 · 点击查看详情</text>
+  </g>
+</svg>
