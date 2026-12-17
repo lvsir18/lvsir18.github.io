@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T18:53:55.242Z",
+  "updatedAt": "2026-12-17T00:54:18.141Z",
   "counts": {
-    "deepseek-ai/deepseek-harness": 296021,
-    "flashml-org/freetoken": 17991,
+    "deepseek-ai/deepseek-harness": 296111,
+    "flashml-org/freetoken": 17995,
     "hqhq1025/ai-course-notes": 236,
     "kimmeen/time-llm": 2725,
     "loveuav/blueskyflightcontrol": 685,
@@ -13,9 +13,9 @@
     "microsoft/agent-lightning": 19117,
     "modelscope/ms-swift": 16327,
     "netmanaiops/chatts": 502,
-    "shareai-lab/learn-claude-code": 81749,
+    "shareai-lab/learn-claude-code": 81750,
     "verl-project/verl": 24605,
-    "xerj-org/xerj": 27479,
-    "yetone/magpie": 49485
+    "xerj-org/xerj": 27490,
+    "yetone/magpie": 49505
   }
 }
