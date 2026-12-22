@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T21:50:23.158Z",
+  "updatedAt": "2026-12-22T10:02:14.382Z",
   "counts": {
-    "deepseek-ai/deepseek-harness": 298343,
-    "flashml-org/freetoken": 18127,
+    "deepseek-ai/deepseek-harness": 298580,
+    "flashml-org/freetoken": 18129,
     "hqhq1025/ai-course-notes": 236,
     "kimmeen/time-llm": 2725,
     "loveuav/blueskyflightcontrol": 686,
@@ -11,11 +11,11 @@
     "lvsir18/cs336spring-2026-learning-assignments": 5,
     "lvsir18/cs336spring-2026-learning-notes": 103,
     "microsoft/agent-lightning": 19128,
-    "modelscope/ms-swift": 16348,
+    "modelscope/ms-swift": 16352,
     "netmanaiops/chatts": 503,
-    "shareai-lab/learn-claude-code": 81893,
-    "verl-project/verl": 24642,
-    "xerj-org/xerj": 28021,
-    "yetone/magpie": 51038
+    "shareai-lab/learn-claude-code": 81912,
+    "verl-project/verl": 24646,
+    "xerj-org/xerj": 28027,
+    "yetone/magpie": 51250
   }
 }
